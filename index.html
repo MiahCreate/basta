@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Marketplace</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <!-- QR Code Library -->
+    <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script> 
+</head>
+<body>
+    <header id="main-header">
+        <nav>
+            <span class="logo">MarketApp</span>
+            <div id="nav-links">
+                <a href="#browse">Browse</a>
+                <a href="#favorites">Favorites</a>
+            </div>
+            <div id="auth-controls">
+                <button id="btn-login" class="button-secondary">Login</button>
+                <button id="btn-dashboard" class="button-primary" style="display:none;">Dashboard</button>
+                <button id="btn-logout" style="display:none;">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="app-content">
+        <div class="content-header">
+            <h2 id="current-view-title">Browse Products</h2>
+        </div>
+        
+        <!-- Main Application Views -->
+        <div id="view-browse" class="view">
+            <!-- Product cards will be rendered here -->
+            <div id="product-feed-container" class="product-grid">
+                <!-- Mock Products -->
+                <p>Loading products...</p>
+            </div>
+        </div>
+        
+        <div id="view-product-detail" class="view" style="display:none;">
+            <!-- Individual product details go here -->
+        </div>
+
+        <div id="view-dashboard" class="view dashboard-layout" style="display:none;">
+            <h3>Your User Dashboard</h3>
+            <p>Welcome! This is where you can manage your profile, products, and orders.</p>
+            <div id="dashboard-content">
+                <!-- Dashboard content like profile settings, listings, orders -->
+            </div>
+        </div>
+
+        <div id="view-auth" class="view auth-view" style="display:none;">
+            <!-- Login/Register form is injected here by auth.js -->
+        </div>
+
+        <div id="view-chat" class="view" style="display:none;">
+            <!-- Chat interface goes here -->
+        </div>
+    </main>
+    
+    <!-- Modal Container for alerts, purchases, and QR codes -->
+    <div id="modal-container"></div>
+    
+    <!-- Global Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display:none;">
+        <div class="spinner"></div>
+        <p>Processing...</p>
+    </div>
+
+    <!-- Load the main JavaScript module -->
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

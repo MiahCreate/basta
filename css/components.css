@@ -1,0 +1,44 @@
+/* css/components.css */
+
+/* Buttons */
+.button, 
+button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.button-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+.button-primary:hover {
+    background-color: #005bb5;
+}
+
+.button-secondary {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid #ccc;
+}
+.button-secondary:hover {
+    background-color: #e0e0e0;
+}
+
+/* Cards (for product listings) */
+.product-card {
+    background: var(--color-white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    overflow: hidden;
+    margin-bottom: 1rem;
+    transition: transform 0.2s;
+}
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+/* ... other component styles (forms, modals) ... */
